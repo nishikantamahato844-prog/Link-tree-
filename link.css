@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Archivo+Black&family=Bebas+Neue&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Sekuya&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Archivo+Black&family=Bebas+Neue&family=Emblema+One&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Sekuya&display=swap');
+body {
+    font-size: 15pt;
+    background-color: #93DBDF;
+    font-family: "Emblema One",sans-serif;
+  
+}
+h1{
+  text-align: center;
+  color: #02586B;
+  font-weight: 700;
+    font-family: "Science Gothic", sans-serif;
+}
+marquee{
+  color: red;
+  border:solid 2px blue;
+  background-color:#64C1BE;
+  color: #02586B;
+  width: 100%;
+  border-radius:20px;
+}
+a{
+ text-decoration: none;
+ color: inherit;
+ display: inline-block;
+ width: 70vw;
+ background-color:#3C9492 ;
+ border: solid 2px #02586B;
+ color: #FFFFFF;
+ text-align: center;
+ line-height: 50px;
+ height: 50px;
+ margin: 20px;
+ border-radius: 25px;
+ height: auto ;
+ 
+}
+div{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  text-align: center;
+  height: 300px;
+  background-color:;
+}
